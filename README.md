@@ -59,10 +59,10 @@ Raisonner sur **toute la chaîne**, du PC jusqu'au moteur : vérifier le réseau
 
 ## Reconstruire
 
-- **STM32** : le dépôt contient le code source (`Core/`) et la configuration `base_robot.ioc`. Les pilotes HAL et FreeRTOS se régénèrent en ouvrant ce fichier dans STM32CubeMX ou STM32CubeIDE. La bibliothèque précompilée micro-ROS n'est pas incluse pour des raisons de taille ; elle se génère avec [micro_ros_stm32cubemx_utils](https://github.com/micro-ROS/micro_ros_stm32cubemx_utils), déjà présent dans le dossier.
+- **STM32** : le dépôt contient le code source (`Core/`) et la configuration `base_robot.ioc`. Les pilotes HAL et FreeRTOS se régénèrent en ouvrant ce fichier dans STM32CubeMX ou STM32CubeIDE. La bibliothèque précompilée micro-ROS n'est pas incluse pour des raisons de taille ; elle se génère avec [micro_ros_stm32cubemx_utils](https://github.com/micro-ROS/micro_ros_stm32cubemx_utils).
 - **IHM** : copier `ihm_ros2/py_ihm` dans le `src/` d'un espace de travail ROS 2, puis `colcon build` et `ros2 run py_ihm ihm_ros2`.
 - **Raspberry Pi** : lancer l'agent micro-ROS sur la liaison série reliée à la Nucleo.
 
 ---
 
-Projet réalisé à l'ENIB à partir de la base de travail fournie par Vincent Kerhoas, que nous remercions pour son accompagnement. Le dossier `micro_ros_stm32cubemx_utils` appartient au projet micro-ROS (licence Apache 2.0).
+Projet réalisé à l'ENIB à partir de la base de travail fournie par Vincent Kerhoas, que nous remercions pour son accompagnement.
