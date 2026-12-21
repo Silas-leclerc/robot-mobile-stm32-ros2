@@ -40,9 +40,13 @@ Les trois niveaux communiquent par des **topics ROS 2** :
 
 ## Ce que j'ai réalisé
 
-- **Asservissement de vitesse des moteurs** : réponse du moteur à un échelon avec une mesure toutes les **5 ms**, identification du gain et de la constante de temps, puis programmation et réglage du **correcteur PI** pour que la vitesse mesurée suive la consigne (tâches `task_MG` et `task_MD` dans `main.c`).
-- Organisation des tâches FreeRTOS et logique des modes de conduite.
-- Mise en route de la chaîne complète PC ↔ Raspberry Pi ↔ STM32 et essais.
+Nous avons travaillé ensemble sur l'ensemble du robot, du PC jusqu'aux moteurs. J'ai participé à toutes les parties :
+
+- **Asservissement de vitesse des moteurs** : réponse du moteur à un échelon avec une mesure toutes les **5 ms**, identification du gain et de la constante de temps, puis programmation et réglage du **correcteur PI** (tâches `task_MG` et `task_MD` dans `main.c`).
+- **Temps réel sous FreeRTOS** : organisation des tâches, files de messages et sémaphores, logique des quatre modes de conduite, détection d'obstacles, affichage LCD.
+- **Communication ROS 2 et micro-ROS** : publications et abonnements entre la STM32, le Raspberry Pi et le PC (commandes, vitesses mesurées, capteurs, position de l'objet suivi).
+- **IHM de commande en PyQt** : envoi des commandes et du mode au robot, affichage en temps réel des capteurs, des vitesses des moteurs et de la vidéo.
+- **Mise en route et essais** de la chaîne complète PC ↔ Raspberry Pi ↔ STM32.
 
 ## Ce que j'en retiens
 
